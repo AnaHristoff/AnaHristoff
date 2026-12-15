@@ -23,7 +23,7 @@ I designed Moldes to turn body measurements into printable patterns for children
 
 For these private projects, I defined the requirements and business rules, chose the architecture and technologies, and directed AI agents that wrote most of the code.
 
-**[Wedding website frontend](https://github.com/AnaHristoff/casamento-frontend)** · React, TypeScript, Material UI  
-I wrote this frontend myself. It organises event information into pages for the schedule, venue, menu and dress code. I also built the separate private site we used for our wedding.
+**[Wedding website frontend](https://github.com/AnaHristoff/wedding-website)** · React, TypeScript, Material UI · [Live demo](https://anahristoff.github.io/wedding-website/)  
+I wrote the original frontend while planning my wedding. Guests can browse the programme, venue gallery and menu. This portfolio edition uses sample content and AI-assisted updates to the navigation, home page and gift list.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/ana-hristoff/)
