@@ -15,8 +15,11 @@ At Grupo Boticário, I worked with Product and Design on features like virtual m
 **[Equipment rental quoting](https://github.com/AnaHristoff/AnaHristoff/blob/main/rental-quotes.md)** · TypeScript, React, Node.js, AWS  
 Can a rental business supply the equipment on the requested dates, and what should it charge? I designed a system that handles pricing, assembly, transport and availability.
 
-**Costura and its pattern engine** · Python, FastAPI, AWS, Claude  
-I use Costura to plan sewing projects. Claude interprets a garment photo and suggests sewing tips. A separate engine drafts pattern pieces from measurements, and the app uses those pieces to calculate fabric needs. That keeps the quantities tied to the geometry.
+**[Costura · Sewing project planner](https://github.com/AnaHristoff/AnaHristoff/blob/main/costura.md)** · Python, FastAPI, AWS, Claude  
+I use Costura to turn garment ideas into printable sewing plans. Claude interprets photos and suggests sewing tips. A separate service calculates fabric needs from the pattern pieces.
+
+**[Moldes · Pattern drafting engine](https://github.com/AnaHristoff/AnaHristoff/blob/main/moldes.md)** · Python, computational geometry, pytest  
+I designed Moldes to turn body measurements into printable patterns for children's clothing. It checks how the pieces will meet at the seams before I cut the fabric.
 
 For these private projects, I defined the requirements and business rules, chose the architecture and technologies, and directed AI agents that wrote most of the code.
 
